@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duylehong.github.io/learn-japanese-kana-kanji-app-ios/sitemap.xml
